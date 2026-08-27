@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "stem-twins"
 version = "0.1.0"
-description = "Find filenames whose normalized stems are likely variants of each other"
+description = "정규화한 파일명이 서로 변형본일 가능성이 있는 그룹을 탐지"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
@@ -25,3 +25,7 @@ stem-twins = "stem_twins:main"
 
 [tool.setuptools]
 py-modules = ["stem_twins"]
+
+[project.urls]
+Source = "https://github.com/Kwondh0321/stem-twins"
+Issues = "https://github.com/Kwondh0321/stem-twins/issues"

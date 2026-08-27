@@ -1,0 +1,2 @@
+[console_scripts]
+stem-twins = stem_twins:main

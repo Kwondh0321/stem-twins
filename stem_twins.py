@@ -1,4 +1,4 @@
-"""Find filenames whose normalized stems are likely variants of each other."""
+"""정규화한 파일명이 서로 변형본일 가능성이 있는 그룹을 탐지. / Find filenames whose normalized stems are likely variants of each other."""
 
 import argparse
 import re
